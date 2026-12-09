@@ -4,13 +4,11 @@ I focus on **deterministic verification, auditable AI-assisted engineering, and 
 
 ---
 
-### Selected Public Projects
+### Selected Projects
 * **[ProcessCore](https://github.com/tondad80-dev/processcore-quantum-intelligence)** — Evidence-first architecture and public showcase for deterministic verification and auditable human–LLM workflows.
+* **[SZIF Subsidy Consulting](https://github.com/tondad80-dev/poradenstvi-zemedelske-dotace)** — Decision-support tooling and operational calculators for agricultural investment planning and subsidy consulting.
+* **[Web Consulting & Administration](https://github.com/tondad80-dev/webove-poradenstvi)** — Custom web development, lightweight prototypes, and technical site administration.
 * **[Sirona](https://github.com/tondad80-dev/sirona-core)** — Simulation, care modeling, and edge telemetry for controlled aquarium and terrarium habitats.
-* **[HoubarSky](https://github.com/tondad80-dev/HoubarSky)** — Web application for foraging routes and field guides with automated test coverage.
-* **[MEU_COREGUARD](https://github.com/tondad80-dev/MEU_COREGUARD)** — Local-first network defense and edge bridge prototype.
-
-*(Public web tools also include [AgriCore Provoz](https://agricore-provoz.tondad80.chatgpt.site) for farm operational calculations.)*
 
 ---
 
