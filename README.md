@@ -4,20 +4,20 @@ I focus on **deterministic verification, auditable AI-assisted engineering, and 
 
 ---
 
+### Open-Source Contributions
+Active contributor focused on regression testing, deterministic replay, and Python packaging/CLI tooling:
+* **[Rhinotape #103](https://github.com/Hoaiduc195/rhinotape/pull/103)** — Added offline test fixtures for four AI providers.
+* **[depdrift #3](https://github.com/mgkvibez/depdrift/pull/3)** — Added SARIF 2.1.0 export for dependency findings, for use with GitHub Code Scanning.
+* **wheelgap / tracker** — Python 3.15 wheel-blocking project rankings and ARM64/Alpine verification benchmarks.
+* **dataprof** — Codebase cleanup and Python dependency fixes.
+
+---
+
 ### Core Focus & Selected Projects
 * **[ProcessCore](https://github.com/tondad80-dev/processcore-quantum-intelligence)** — Evidence-first architecture and public showcase for deterministic verification and auditable human–LLM workflows.
 * **SZIF Subsidy Consulting** *(private repo)* — Decision-support tooling and operational calculators for Czech agricultural investment planning and subsidy consulting.
 * **Web Consulting & Administration** *(private repo)* — Custom website prototypes, lightweight web tooling, and technical site administration.
 * **[Sirona](https://sirona-living-systems.tondad80.chatgpt.site)** — Parametric habitat modeling, simulation scenarios, and edge telemetry for controlled aquarium and terrarium environments.
-
----
-
-### Open-Source Contributions
-Active contributor focused on regression testing, deterministic replay, and Python packaging/CLI tooling:
-* **wheelgap / tracker** — Python 3.15 wheel-blocking project rankings and ARM64/Alpine verification benchmarks.
-* **rhinotape** — Regression fixes, replay/proxy improvements, and documentation PRs.
-* **depdrift** — SARIF 2.1.0 output integration for GitHub Code Scanning and CLI improvements.
-* **dataprof** — Codebase cleanup and Python dependency fixes.
 
 ---
 
