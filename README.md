@@ -9,7 +9,8 @@ Active contributor focused on regression testing, deterministic replay, and Pyth
 * **[Rhinotape #99](https://github.com/Hoaiduc195/rhinotape/pull/99)** — Enforced required JSON and grounding checks to prevent false passes in AI evaluations, with five offline regression cases.
 * **[depdrift #3](https://github.com/mgkvibez/depdrift/pull/3)** — Added SARIF 2.1.0 export for dependency findings, for use with GitHub Code Scanning.
 * **[Wheelgap Tracker #344](https://github.com/wheelgap/tracker/pull/344)** — Ranked missing Python 3.15 wheels using a snapshot of 115 projects, 30 of them blocked. Other Wheelgap work includes ARM64/Alpine verification benchmarks.
-* **dataprof** — Codebase cleanup and Python dependency fixes.
+* **[Dataprof #1595](https://github.com/AndreaBozzo/dataprof/pull/1595)** — Added `--encoding` to the Dataprof CLI for CSV files in Latin-1 and Windows-1252.
+* **[Agentest #884](https://github.com/srpadmanabhuni/agentest/pull/884)** — Added passing and failing OpenTelemetry traces to verify that a summary waits for both parallel reads.
 
 ---
 
