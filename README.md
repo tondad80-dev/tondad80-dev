@@ -23,5 +23,5 @@ Active contributor focused on regression testing, deterministic replay, and Pyth
 ---
 
 ### Links
-* [LinkedIn](https://www.linkedin.com/in/tonda-dospiva-b160281a7/)
+* [LinkedIn](https://www.linkedin.com/in/antonin-dospiva/)
 * [Public Portfolio & Case Studies](https://tondad80-dev.github.io/processcore-quantum-intelligence/)
