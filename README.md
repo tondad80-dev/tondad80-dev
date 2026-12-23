@@ -4,6 +4,8 @@
 
 I build verification tools and regression tests for AI-assisted workflows. I work mainly with Python, SQLite and Linux, including on Raspberry Pi. My background in compliance auditing and agriculture taught me to ask what evidence would show that a change works.
 
+I’m a **[co-maintainer of Agentest’s multi-agent checks](https://github.com/srpadmanabhuni/agentest/blob/8315ad4f7977d3e18ab9b6f60a2b6efee7664cf8/README.md#L564)**.
+
 ### Independent code review
 
 **[Agentest #531](https://github.com/srpadmanabhuni/agentest/pull/531#issuecomment-7912179802)** — I reproduced two bugs in the A2A importer. It could drop a tool call with empty arguments or report a result for an unfinished task. The [maintainer fixed both](https://github.com/srpadmanabhuni/agentest/pull/531#issuecomment-7912556264). I [verified both regression cases](https://github.com/srpadmanabhuni/agentest/pull/531#issuecomment-7912692041) against the original and corrected versions.
