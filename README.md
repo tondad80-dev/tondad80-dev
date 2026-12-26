@@ -4,7 +4,7 @@
 
 I build verification tools and regression tests for AI-assisted workflows. I work mainly with Python, SQLite and Linux, including on Raspberry Pi. My background in compliance auditing and agriculture taught me to ask what evidence would show that a change works.
 
-I’m a **[co-maintainer of Agentest’s multi-agent checks](https://github.com/srpadmanabhuni/agentest/blob/8315ad4f7977d3e18ab9b6f60a2b6efee7664cf8/README.md#L564)**.
+I **[co-maintain Agentest’s multi-agent checks](https://github.com/srpadmanabhuni/agentest/blob/8315ad4f7977d3e18ab9b6f60a2b6efee7664cf8/README.md#L564)**. As a **[Community Deputy](https://github.com/srpadmanabhuni/agentest/blob/main/GOVERNANCE.md#community-deputies)**, I focus on practical multi-agent examples and help framework developers make their first contributions to Agentest. [My acceptance in discussion #102](https://github.com/srpadmanabhuni/agentest/discussions/102#discussioncomment-20774328)
 
 ### Independent code review
 
