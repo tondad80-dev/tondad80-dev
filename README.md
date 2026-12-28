@@ -32,5 +32,5 @@ As of 21 December 2026, maintainers have merged [52 of my pull requests across 1
 ---
 
 ### Links
-* [LinkedIn](https://www.linkedin.com/in/antonin-dospiva/)
+* [LinkedIn](https://www.linkedin.com/in/antonin-dospiva/?locale=en-US)
 * [Public Portfolio & Case Studies](https://tondad80-dev.github.io/processcore-quantum-intelligence/)
