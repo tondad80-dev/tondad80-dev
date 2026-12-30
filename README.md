@@ -24,7 +24,7 @@ As of 21 December 2026, maintainers have merged [52 of my pull requests across 1
 ---
 
 ### Selected projects
-* **[ProcessCore](https://github.com/tondad80-dev/processcore-quantum-intelligence)** — Evidence-first architecture and public showcase for deterministic verification and auditable human–LLM workflows.
+* **[ProcessCore](https://github.com/tondad80-dev/tondad80-dev.github.io)** — Case studies and regression tests showing how I reproduce failures in AI-assisted workflows and verify fixes.
 * **SZIF Subsidy Consulting** *(private repo)* — Decision-support tooling and operational calculators for Czech agricultural investment planning and subsidy consulting.
 * **Web Consulting & Administration** *(private repo)* — Custom website prototypes, lightweight web tooling, and technical site administration.
 * **[Sirona](https://sirona-living-systems.tondad80.chatgpt.site)** — Aquarium and terrarium design, simulations and manual care records. The [telemetry sample](https://sirona-living-systems.tondad80.chatgpt.site/simulation/public-manifest.json) uses synthetic data. Physical sensor integration remains unverified.
@@ -33,4 +33,4 @@ As of 21 December 2026, maintainers have merged [52 of my pull requests across 1
 
 ### Links
 * [LinkedIn](https://www.linkedin.com/in/antonin-dospiva/?locale=en-US)
-* [Public Portfolio & Case Studies](https://tondad80-dev.github.io/processcore-quantum-intelligence/)
+* [ProcessCore portfolio and case studies](https://tondad80-dev.github.io/)
