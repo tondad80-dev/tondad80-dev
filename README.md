@@ -8,11 +8,15 @@ I **[co-maintain Agentest’s multi-agent checks](https://github.com/srpadmanabh
 
 ### Independent code review
 
+**Reviewing multi-agent checks.** I requested changes when [a refund could serve as evidence for its own amount](https://github.com/srpadmanabhuni/agentest/pull/1619#pullrequestreview-6560705024) and when [the order of two simultaneous calls changed a retry verdict](https://github.com/srpadmanabhuni/agentest/pull/1777#pullrequestreview-6563846945). The maintainer confirmed both findings and requested [a refund regression test](https://github.com/srpadmanabhuni/agentest/pull/1619#issuecomment-8250164270) and [both call orders](https://github.com/srpadmanabhuni/agentest/pull/1777#issuecomment-8250164555).
+
+**[Agentest #1810](https://github.com/srpadmanabhuni/agentest/pull/1810#issuecomment-8250214465)** — Agentest counted one ticket twice. I traced the false alarm to the order in which the tool call and its MCP transport were exported. At the [maintainer’s request](https://github.com/srpadmanabhuni/agentest/pull/1810#issuecomment-8259917563), I submitted [#1869](https://github.com/srpadmanabhuni/agentest/pull/1869) with eight regression cases. A genuine duplicate still fails. [Awaiting a merge decision as of 31 December 2026](https://github.com/srpadmanabhuni/agentest/pull/1869#issuecomment-8260766763).
+
 **[Agentest #531](https://github.com/srpadmanabhuni/agentest/pull/531#issuecomment-7912179802)** — I reproduced two bugs in the A2A importer. It could drop a tool call with empty arguments or report a result for an unfinished task. The [maintainer fixed both](https://github.com/srpadmanabhuni/agentest/pull/531#issuecomment-7912556264). I [verified both regression cases](https://github.com/srpadmanabhuni/agentest/pull/531#issuecomment-7912692041) against the original and corrected versions.
 
 ### Merged open-source contributions
 
-As of 21 December 2026, maintainers have merged [52 of my pull requests across 12 external repositories](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+is%3Apublic+author%3Atondad80-dev+-user%3Atondad80-dev+merged%3A%3C%3D2026-12-21), including 18 in Rhinotape and 10 in Agentest.
+As of 31 December 2026, maintainers have merged [64 of my pull requests across 14 external repositories](https://github.com/search?type=pullrequests&q=is%3Apr+is%3Amerged+is%3Apublic+author%3Atondad80-dev+-user%3Atondad80-dev+merged%3A%3C%3D2026-12-31T19%3A22%3A00Z), including 19 in Agentest and 19 in Rhinotape.
 
 * **[Rhinotape #280](https://github.com/Hoaiduc195/rhinotape/pull/280)** — I changed cassette downloads to reuse verified files on disk. In an offline benchmark with 32 distinct blocks and one repeat, the median peak memory tracked by `tracemalloc` fell **95.6%** across three runs, from 4,134.8 to 183.1 KiB.
 * **[Rhinotape #99](https://github.com/Hoaiduc195/rhinotape/pull/99)** — Enforced required JSON and grounding checks to prevent false passes in AI evaluations, with five offline regression cases.
